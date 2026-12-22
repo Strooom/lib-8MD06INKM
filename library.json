@@ -1,0 +1,17 @@
+{
+  "name": "lib-8MD06INKM",
+  "version": "0.0.0",
+  "description": "Platform independent driver for Futaba chip-in-glass VFD displays like the 8-MD-06INKM.",
+  "keywords": ["vfd", "futaba", "8-MD-06INKM", "display"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Strooom/lib-8MD06INKM.git"
+  },
+  "authors": [{ "name": "Pascal Roobrouck" }],
+  "frameworks": "*",
+  "platforms": "*",
+  "build": {
+    "srcDir": "src",
+    "includeDir": "src"
+  }
+}

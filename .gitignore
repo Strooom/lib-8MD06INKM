@@ -1,0 +1,7 @@
+# Build output : host tests, tests on the target
+build-tests/
+build-target/
+build/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json

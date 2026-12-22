@@ -1,0 +1,18 @@
+# C / C++ formatting, from repo-templates. Applied on save in the devcontainer and checked in CI, both with the
+# clang-format of the devcontainer image. Only the differences with the Google style are listed.
+BasedOnStyle: Google
+Standard: c++17
+IndentWidth: 4
+TabWidth: 4
+AccessModifierOffset: -2
+ColumnLimit: 240
+AlignConsecutiveAssignments: Consecutive
+AlignConsecutiveMacros: Consecutive
+FixNamespaceComments: false
+IncludeBlocks: Preserve
+SortIncludes: Never
+SpacesBeforeTrailingComments: 8
+PointerAlignment: Left
+DerivePointerAlignment: false
+# Tables (arrays of brace-initialised rows) keep one row per line, with aligned columns
+AlignArrayOfStructures: Left

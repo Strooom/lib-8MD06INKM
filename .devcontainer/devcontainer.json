@@ -1,0 +1,22 @@
+{
+  "name": "${localWorkspaceFolderBasename}",
+
+  // Dockerfile source: https://github.com/Strooom/tools-devcontainer
+  // The image adds the VS Code extensions and settings (formatting, debugging).
+  "image": "ghcr.io/strooom/tools-devcontainer:v1.4",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cmake-tools"
+      ],
+      "settings": {
+        "C_Cpp.default.compilerPath": "arm-none-eabi-gcc"
+      }
+    }
+  },
+
+  // Bind-mounted repo is owned by the host user; the container runs as
+  // root, so git flags the mismatch as "dubious ownership" without this.
+  "postCreateCommand": "git config --global --add safe.directory ${containerWorkspaceFolder} && git submodule update --init --recursive"
+}

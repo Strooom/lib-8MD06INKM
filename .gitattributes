@@ -1,0 +1,16 @@
+# Normalize all text files to LF in the repository and on checkout,
+# regardless of the platform (Windows/Simplicity Studio vs. Linux container)
+# used to check them out or generate them.
+* text=auto eol=lf
+
+# Never touch binaries
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.a binary
+*.o binary
+*.out binary
+*.bin binary
+*.hex binary
+*.s37 binary
